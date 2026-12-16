@@ -53,6 +53,10 @@ body {
   flex-wrap: wrap;
 }
 
+.baris-pencarian {
+  margin-bottom: 12px;
+}
+
 .input,
 .select {
   padding: 10px 12px;
